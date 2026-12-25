@@ -2,27 +2,38 @@
 
 ![WILDSEN — software, productivity and creative technology](./assets/banner.svg)
 
-[**Website**](https://wildsens.github.io/) · [**Steam Workshop**](https://steamcommunity.com/sharedfiles/filedetails/?id=3861554113)
+**Productivity tools · Creative interfaces · Open source**
+
+[Website](https://wildsens.github.io/) · [Obsidian plugins](https://community.obsidian.md/users/wildsens) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861554113)
 
 </div>
 
 ## 01 / Featured projects
 
-| Project | What it does | Get started |
-| :--- | :--- | :--- |
-| **Wildsen Activity Timer** | Track activities and save sessions to Obsidian daily notes. | [Obsidian Community](https://community.obsidian.md/plugins/wildsen-activity-timer) |
-| **Wildsen Wallpaper Sync** | Connect an interactive desktop checklist to Obsidian locally. | [Obsidian Community](https://community.obsidian.md/plugins/wildsen-wallpaper-sync) |
-| **WILDSEN Daily HUD** | Customizable desktop wallpaper for Wallpaper Engine. | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861554113) |
-| **Wildsen Today** | Android productivity companion. | [Download APK](https://github.com/Wildsens/wildsen-today/releases/latest) |
+<p align="center">
+  <a href="https://github.com/Wildsens/wildsen-activity-timer"><img width="48%" alt="Activity Timer — illustrated interface preview" src="https://raw.githubusercontent.com/Wildsens/wildsen-activity-timer/main/images/preview.svg"></a>
+  <a href="https://github.com/Wildsens/wildsen-wallpaper-sync"><img width="48%" alt="Wallpaper Sync — illustrated interface preview" src="https://raw.githubusercontent.com/Wildsens/wildsen-wallpaper-sync/main/images/preview.svg"></a>
+</p>
 
-## 02 / What I build
+| Project | Get started |
+| :--- | :--- |
+| **Activity Timer** — Focus, track time and save sessions to daily notes. | [Install](https://community.obsidian.md/plugins/wildsen-activity-timer) · [Code](https://github.com/Wildsens/wildsen-activity-timer) |
+| **Wallpaper Sync** — Connect your desktop HUD to Obsidian locally. | [Install](https://community.obsidian.md/plugins/wildsen-wallpaper-sync) · [Code](https://github.com/Wildsens/wildsen-wallpaper-sync) |
+| **Daily HUD** — Customizable interactive desktop wallpaper. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861554113) |
+| **Wildsen Today** — Android checklist, timer and customizable widgets. | [Download APK](https://github.com/Wildsens/wildsen-today/releases/latest) |
 
-- Productivity tools that fit everyday workflows
-- Web interfaces and interactive desktop experiences
-- Experiments in software, electronics and creative technology
+## 02 / Currently building
 
-## 03 / Open source
+- Better daily workflows across desktop and phone.
+- Reliable synchronization and more responsive interfaces.
+- Experiments in web development, electronics and creative technology.
 
-Both Obsidian plugins are available under the **MIT License**. Install them directly from the Obsidian Community directory. You can also visit my [Obsidian developer profile](https://community.obsidian.md/users/wildsens).
+Wildsen Today works in local mode; Google Drive access for new users is awaiting verification.
+
+## 03 / Open source & feedback
+
+Both Obsidian plugins are **MIT-licensed**. Try them and share what works (or what doesn't) through their GitHub issues.
+
+[Timer feedback](https://github.com/Wildsens/wildsen-activity-timer/issues) · [Wallpaper feedback](https://github.com/Wildsens/wildsen-wallpaper-sync/issues) · [Android feedback](https://github.com/Wildsens/wildsen-today/issues)
 
 > Simple tools. Thoughtful design. Built to be used.
