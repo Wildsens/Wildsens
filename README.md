@@ -1,6 +1,6 @@
 <div align="center">
 
-![WILDSEN — software, productivity and creative technology](./assets/banner.svg)
+![WILDSEN — software, productivity and creative technology](./assets/banner-evangelion.jpg)
 
 **Productivity tools · Creative interfaces · Open source**
 
