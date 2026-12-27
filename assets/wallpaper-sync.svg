@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<title>Wildsen Wallpaper Sync · Illustrated preview</title>
+<defs>
+<linearGradient id="ice">
+<stop stop-color="#ff99d6"/>
+<stop offset=".52" stop-color="#f7deff"/>
+<stop offset="1" stop-color="#79f3ff"/>
+</linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+<path d="M36 0H0V36" fill="none" stroke="#424c80" stroke-width="1" opacity=".33"/>
+</pattern>
+<pattern id="stripe" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="6" height="20" fill="#ffabdc" opacity=".16"/>
+</pattern>
+</defs>
+<rect width="1200" height="800" fill="#0c1229"/>
+<rect width="1200" height="800" fill="url(#grid)"/>
+<path d="M1040 0H1200V275H985Z" fill="url(#stripe)"/>
+<rect x="34" y="34" width="1132" height="732" rx="16" fill="none" stroke="#424e7b"/>
+<path d="M34 52Q34 34 52 34H1166V42H34Z" fill="url(#ice)"/>
+<text x="64" y="88" font-family="monospace" font-size="20" font-weight="700" fill="#79f3ff" >WILDSEN  /  PLUGIN 02</text>
+<text x="64" y="151" font-family="Arial, sans-serif" font-size="51" font-style="italic" fill="url(#ice)" font-weight="800" >WALLPAPER SYNC</text>
+<text x="66" y="188" font-family="Arial, sans-serif" font-size="23" fill="#c0cbe5" font-weight="400" >Your daily checklist, right on the Windows desktop.</text>
+<rect x="64" y="230" width="630" height="462" rx="10" fill="#182341" stroke="#434e71"/>
+<rect x="78" y="244" width="602" height="434" rx="6" fill="#0f172c" stroke="#454b73"/>
+<path d="M78 246H680V321H78Z" fill="#ffabdc"/>
+<rect x="451" y="246" width="229" height="75" fill="url(#stripe)"/>
+<text x="98" y="269" font-family="monospace" font-size="12" font-weight="700" fill="#15132e" >WILDSEN // TODAY</text>
+<text x="98" y="307" font-family="Arial, sans-serif" font-size="35" fill="#15132e" font-weight="800" >Today.</text>
+<rect x="100" y="345" width="18" height="18" rx="2" fill="#ffabdc" stroke="#ffabdc" stroke-width="2"/>
+<path d="M104 354l4 4 7 -9" fill="none" stroke="#0e152d" stroke-width="2.5"/>
+<text x="135" y="360" font-family="Arial, sans-serif" font-size="19" fill="#e2e9ff" font-weight="400" >Study English</text>
+<path d="M99 383H657" stroke="#303c63"/>
+<rect x="100" y="399" width="18" height="18" rx="2" fill="#ffabdc" stroke="#ffabdc" stroke-width="2"/>
+<path d="M104 408l4 4 7 -9" fill="none" stroke="#0e152d" stroke-width="2.5"/>
+<text x="135" y="414" font-family="Arial, sans-serif" font-size="19" fill="#e2e9ff" font-weight="400" >Read a chapter</text>
+<path d="M99 437H657" stroke="#303c63"/>
+<rect x="100" y="453" width="18" height="18" rx="2" fill="none" stroke="#ffabdc" stroke-width="2"/>
+<text x="135" y="468" font-family="Arial, sans-serif" font-size="19" fill="#e2e9ff" font-weight="400" >Build a small project</text>
+<path d="M99 491H657" stroke="#303c63"/>
+<rect x="100" y="507" width="18" height="18" rx="2" fill="none" stroke="#ffabdc" stroke-width="2"/>
+<text x="135" y="522" font-family="Arial, sans-serif" font-size="19" fill="#e2e9ff" font-weight="400" >Review daily notes</text>
+<path d="M99 545H657" stroke="#303c63"/>
+<rect x="100" y="561" width="18" height="18" rx="2" fill="none" stroke="#ffabdc" stroke-width="2"/>
+<text x="135" y="576" font-family="Arial, sans-serif" font-size="19" fill="#e2e9ff" font-weight="400" >Exercise</text>
+<path d="M99 599H657" stroke="#303c63"/>
+<rect x="100" y="638" width="556" height="5" rx="2" fill="#46577b"/>
+<rect x="100" y="638" width="222" height="5" rx="2" fill="#ffabdc"/>
+<text x="100" y="664" font-family="monospace" font-size="13" font-weight="700" fill="#ffabdc" >2 / 5 COMPLETE</text>
+<text x="655" y="664" font-family="monospace" font-size="13" font-weight="700" fill="#79f3ff" text-anchor="end">40%</text>
+<rect x="731" y="230" width="404" height="462" rx="10" fill="#18203e" stroke="#48577d"/>
+<text x="754" y="264" font-family="monospace" font-size="16" font-weight="700" fill="#79f3ff" >LOCAL OBSIDIAN SYNC</text>
+<text x="754" y="303" font-family="Arial, sans-serif" font-size="34" fill="#f0f5ff" font-weight="800" >Pair once.</text>
+<text x="754" y="340" font-family="Arial, sans-serif" font-size="17" fill="#dce5fb" font-weight="400" >1. Open the command palette.</text>
+<text x="754" y="371" font-family="Arial, sans-serif" font-size="16" fill="#dce5fb" font-weight="400" >2. Run Pair wallpaper with local code.</text>
+<text x="754" y="402" font-family="Arial, sans-serif" font-size="16" fill="#dce5fb" font-weight="400" >3. Send and confirm the matching code.</text>
+<rect x="754" y="425" width="357" height="46" rx="5" fill="#79f3ff" stroke="#79f3ff"/>
+<text x="932" y="455" font-family="Arial, sans-serif" font-size="17" fill="#101129" font-weight="800" text-anchor="middle">SEND TO OBSIDIAN</text>
+<rect x="754" y="486" width="357" height="53" rx="5" fill="#10162e" stroke="#48577d"/>
+<text x="771" y="505" font-family="monospace" font-size="11" font-weight="700" fill="#79f3ff" >PAIR CODE ENDING</text>
+<text x="771" y="525" font-family="monospace" font-size="17" font-weight="700" fill="#79f3ff" >DEMO ONLY</text>
+<rect x="754" y="555" width="357" height="45" rx="5" fill="#202d50" stroke="#79f3ff"/>
+<text x="932" y="583" font-family="Arial, sans-serif" font-size="18" fill="#79f3ff" font-weight="700" text-anchor="middle">CONNECT</text>
+<text x="754" y="633" font-family="Arial, sans-serif" font-size="19" fill="#dce5fb" font-weight="600" >Same PC • No cloud server</text>
+<text x="754" y="662" font-family="Arial, sans-serif" font-size="14" fill="#b7c9e4" font-weight="400" >Keep Obsidian open during live sync.</text>
+<text x="64" y="736" font-family="monospace" font-size="16" font-weight="700" fill="#ffabdc" >LOCAL ONLY • FREE • MIT LICENSED</text>
+<text x="1135" y="737" font-family="Arial, sans-serif" font-size="15" fill="#b5c1e1" font-weight="400" text-anchor="end">Illustrated pairing preview • demo data</text>
+</svg>
